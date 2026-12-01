@@ -6,8 +6,8 @@
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#101012",
-  "theme_color": "#101012",
+  "background_color": "#111316",
+  "theme_color": "#111316",
   "description": "Estudo, simulados e audioteca de Teologia.",
   "icons": [
     {
